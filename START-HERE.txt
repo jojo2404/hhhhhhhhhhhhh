@@ -1,0 +1,14 @@
+DEM SIGNATURE PRO V2 — START HERE
+
+1) Apri index.html per il builder.
+2) Apri showcase.html per la demo animata.
+3) Carica tutto su GitHub.
+4) Attiva GitHub Pages.
+5) Scegli la firma che preferisci:
+   - signature.html = corporate
+   - signature-dual-animated.html = premium
+   - signature-outlook.html = outlook safe
+
+NOTA
+Le immagini sono già nella root del progetto.
+Non devi creare una cartella assets.

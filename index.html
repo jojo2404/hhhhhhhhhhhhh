@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d5ea8">
+  <title>DEM Signature Builder — Executive Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">DEM SUPERMERCATI · EXECUTIVE SIGNATURE SYSTEM</span>
+        <h1>Firma email corporate, pulita e davvero professionale.</h1>
+        <p>Compila i dati, scegli la variante, visualizza l’anteprima reale e copia la firma pronta per Gmail o Outlook. Ho separato la <strong>firma email seria</strong> dalla <strong>showcase animata</strong>, così il risultato sembra davvero da multinazionale.</p>
+        <div class="hero-actions">
+          <a class="hero-link" href="showcase.html">Apri showcase animata</a>
+          <span class="hero-mini">Consigliata per portfolio / GitHub Pages</span>
+        </div>
+      </div>
+      <div class="hero-brand">
+        <img src="logo-dem.png" alt="DEM Supermercati" class="hero-logo">
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="panel controls">
+        <div class="panel-head">
+          <div>
+            <span class="kicker">01</span>
+            <h2>Dati firma</h2>
+          </div>
+          <span class="status" id="hostingStatus">Controllo hosting…</span>
+        </div>
+
+        <div class="form-grid">
+          <label><span>Nome e cognome</span><input id="name" type="text" value="Joel Ciani" autocomplete="name"></label>
+          <label><span>Ruolo</span><input id="role" type="text" value="Ufficio Amministrazione"></label>
+          <label><span>Email</span><input id="email" type="email" placeholder="nome@supermercatidem.it" autocomplete="email"></label>
+          <label><span>Telefono</span><input id="phone" type="tel" placeholder="+39 06 1234567" autocomplete="tel"></label>
+          <label><span>Sede</span><input id="location" type="text" value="Ciampino · RM"></label>
+          <label><span>Sito</span><input id="website" type="url" value="https://www.supermercatidem.com/"></label>
+          <label class="full"><span>LinkedIn aziendale</span><input id="linkedin" type="url" value="https://www.linkedin.com/company/dem-supermercati/"></label>
+        </div>
+
+        <div class="mode-block">
+          <span class="mode-label">Variante firma</span>
+          <div class="mode-options" role="radiogroup" aria-label="Variante firma">
+            <label class="mode-option active">
+              <input type="radio" name="mode" value="standard" checked>
+              <strong>Standard corporate</strong>
+              <small>Pulita, elegante, consigliata per uso reale</small>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="mode" value="premium">
+              <strong>Premium executive</strong>
+              <small>Più raffinata, più presenza visiva</small>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="mode" value="outlook">
+              <strong>Outlook safe</strong>
+              <small>Versione essenziale e compatibile</small>
+            </label>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" id="copySignature" type="button">Copia firma</button>
+          <button class="btn secondary" id="downloadHtml" type="button">Scarica HTML</button>
+        </div>
+
+        <p class="micro-note" id="modeNote">Standard corporate è la scelta giusta se vuoi una firma seria, pulita e quotidiana.</p>
+      </aside>
+
+      <section class="panel preview-panel">
+        <div class="panel-head">
+          <div>
+            <span class="kicker">02</span>
+            <h2>Anteprima reale</h2>
+          </div>
+          <span class="status soft" id="previewModeLabel">Standard corporate</span>
+        </div>
+
+        <div class="mail-surface">
+          <div id="signaturePreview" class="signature-preview" aria-live="polite"></div>
+        </div>
+
+        <div class="preview-help">
+          <strong>Nota pratica:</strong> per la vera firma email ho tenuto il design professionale e pulito. L’animazione è nella pagina <strong>showcase.html</strong>, così non rovina il tono corporate della firma.
+        </div>
+      </section>
+    </section>
+
+    <section class="install-strip">
+      <div><span>1</span><strong>Carica su GitHub</strong></div>
+      <div><span>2</span><strong>Attiva GitHub Pages</strong></div>
+      <div><span>3</span><strong>Apri il builder</strong></div>
+      <div><span>4</span><strong>Copia e incolla</strong></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
